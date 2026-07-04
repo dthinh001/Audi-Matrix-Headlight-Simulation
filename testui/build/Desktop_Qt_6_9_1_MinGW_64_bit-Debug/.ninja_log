@@ -1,0 +1,49 @@
+# ninja log v6
+14	566	7725800591549774	testui_autogen/timestamp	ca857a1f1fd50a1b
+14	566	7725800591549774	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+14	566	7725800591549774	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+14	566	7725800591549774	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+5	25	7725800585739767	CMakeFiles/clean.additional	baedbe210acaa455
+566	1888	7725800592029776	CMakeFiles/testui.dir/testui_autogen/mocs_compilation.cpp.obj	7fab97633306ea80
+570	1965	7725800592069780	CMakeFiles/testui.dir/mainwindow.cpp.obj	38e60e494010102b
+25	30	7725800585939766	clean	577b940aee94fbd7
+20	602	7725807100359057	testui_autogen/timestamp	ca857a1f1fd50a1b
+20	602	7725807100359057	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+20	602	7725807100359057	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+20	602	7725807100359057	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+602	1923	7725807100839053	CMakeFiles/testui.dir/testui_autogen/mocs_compilation.cpp.obj	5d790b3357912119
+606	1991	7725807100879061	CMakeFiles/testui.dir/mainwindow.cpp.obj	a30b8d9b1b54abf9
+604	2172	7725807100859052	CMakeFiles/testui.dir/main.cpp.obj	9503cf16bb5033a7
+9	107	7725811822510850	testui_autogen/timestamp	ca857a1f1fd50a1b
+9	107	7725811822510850	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+9	107	7725811822510850	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+9	107	7725811822510850	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+108	1597	7725811823500856	CMakeFiles/testui.dir/main.cpp.obj	9503cf16bb5033a7
+110	1627	7725811823520853	CMakeFiles/testui.dir/mainwindow.cpp.obj	a30b8d9b1b54abf9
+1627	1761	7725811838686088	testui.exe	d20e6ddcd85f3f45
+9	566	7725814165376255	testui_autogen/timestamp	ca857a1f1fd50a1b
+9	566	7725814165376255	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+9	566	7725814165376255	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+9	566	7725814165376255	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+570	2488	7725814166016257	CMakeFiles/testui.dir/main.cpp.obj	9503cf16bb5033a7
+572	2550	7725814166046257	CMakeFiles/testui.dir/mainwindow.cpp.obj	a30b8d9b1b54abf9
+567	2565	7725814165986257	CMakeFiles/testui.dir/testui_autogen/mocs_compilation.cpp.obj	5d790b3357912119
+2565	2711	7725814185976282	testui.exe	d20e6ddcd85f3f45
+8	101	7725815826614575	testui_autogen/timestamp	ca857a1f1fd50a1b
+8	101	7725815826614575	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+8	101	7725815826614575	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+8	101	7725815826614575	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+102	1594	7725815827554578	CMakeFiles/testui.dir/mainwindow.cpp.obj	a30b8d9b1b54abf9
+1594	1734	7725815842484595	testui.exe	d20e6ddcd85f3f45
+8	135	7726031152082970	testui_autogen/timestamp	ca857a1f1fd50a1b
+8	135	7726031152082970	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+8	135	7726031152082970	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+8	135	7726031152082970	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+135	1936	7726031153360119	CMakeFiles/testui.dir/mainwindow.cpp.obj	a30b8d9b1b54abf9
+1936	2297	7726031171362474	testui.exe	d20e6ddcd85f3f45
+9	101	7726033276381771	testui_autogen/timestamp	ca857a1f1fd50a1b
+9	101	7726033276381771	testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+9	101	7726033276381771	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/timestamp	ca857a1f1fd50a1b
+9	101	7726033276381771	C:/Users/ADMIN/OneDrive - Hanoi University of Science and Technology/Desktop/HUST/KTLT/testui/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/testui_autogen/mocs_compilation.cpp	ca857a1f1fd50a1b
+102	1644	7726033277311772	CMakeFiles/testui.dir/mainwindow.cpp.obj	a30b8d9b1b54abf9
+1644	1784	7726033292748690	testui.exe	d20e6ddcd85f3f45
