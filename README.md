@@ -52,6 +52,9 @@ The ESP32-CAM sends the detected vehicle x-coordinate as a raw byte through UART
 
 Since the coordinate is transmitted as a raw byte, Hercules may display the response in HEX format
 
+## Demo Video
+Drive: https://drive.google.com/drive/u/1/folders/1Bg6Y7V8NmcueUnkSE32l2WKGzQtju8EU
+
 ## What I Learned
 
 - Deploying an Edge Impulse object detection model on ESP32-CAM
